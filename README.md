@@ -6,7 +6,7 @@
 ![Docker](https://img.shields.io/badge/Dockerfile-1.3%25-2496ED?logo=docker&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## Table of Contents
+#### Table of Contents
 
 - [About](#about)
 - [Features](#features)
