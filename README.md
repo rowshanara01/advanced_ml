@@ -30,7 +30,7 @@
 
 Describe what the project does, the problem it solves, and who it is for. Two or three sentences is enough.
 
-## Features
+#### Features
 
 - Feature one: what it does and why it is useful
 - Feature two
