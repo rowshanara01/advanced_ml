@@ -167,7 +167,7 @@ Run with coverage:
 pytest --cov=app
 ```
 
-## Deployment
+#### Deployment
 
 The included `Dockerfile` makes deployment straightforward on any platform that supports containers, such as:
 
