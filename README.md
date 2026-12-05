@@ -191,7 +191,7 @@ The included `Dockerfile` makes deployment straightforward on any platform that 
 - [ ] Add API documentation
 - [ ] Add a docker-compose setup
 
-## Contributing
+#### Contributing
 
 Contributions are welcome.
 
