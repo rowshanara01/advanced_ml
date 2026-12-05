@@ -138,7 +138,7 @@ Settings are read from environment variables. Create a `.env` file in the projec
 
 > Never commit your real `.env` file. Keep it in `.gitignore`.
 
-## Usage
+#### Usage
 
 Show a basic example of how to use the project:
 
