@@ -108,7 +108,7 @@ your-repo-name/
    python app/main.py
    ```
 
-### Run with Docker
+#### Run with Docker
 
 1. Build the image:
 
