@@ -26,7 +26,7 @@
 - [Contributors](#contributors)
 - [License](#license)
 
-## About
+#### About
 
 Describe what the project does, the problem it solves, and who it is for. Two or three sentences is enough.
 
