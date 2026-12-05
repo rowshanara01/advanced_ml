@@ -37,7 +37,7 @@ Describe what the project does, the problem it solves, and who it is for. Two or
 - Feature three
 - Containerized with Docker for a consistent setup on any machine
 
-## Tech Stack
+#### Tech Stack
 
 | Layer            | Technology                    |
 |------------------|-------------------------------|
