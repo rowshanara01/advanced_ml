@@ -175,7 +175,7 @@ The included `Dockerfile` makes deployment straightforward on any platform that 
 - Google Cloud Run, AWS ECS, or Azure Container Apps
 - Render or Railway (connect the GitHub repo and let them build the Dockerfile)
 
-## Troubleshooting
+#### Troubleshooting
 
 | Problem                          | Fix                                                        |
 |----------------------------------|------------------------------------------------------------|
