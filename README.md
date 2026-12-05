@@ -69,7 +69,7 @@ your-repo-name/
 - [Docker](https://docs.docker.com/get-docker/) (optional, for the container setup)
 - [Git](https://git-scm.com/)
 
-### Local Setup
+#### Local Setup
 
 1. Clone the repository:
 
