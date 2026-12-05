@@ -126,7 +126,7 @@ your-repo-name/
 
 To stop the container, press `Ctrl + C`, or run `docker ps` to find its ID and `docker stop <container-id>`.
 
-## Configuration
+#### Configuration
 
 Settings are read from environment variables. Create a `.env` file in the project root:
 
