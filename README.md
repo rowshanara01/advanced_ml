@@ -60,7 +60,7 @@ your-repo-name/
 └── README.md
 ```
 
-## Getting Started
+#### Getting Started
 
 ### Prerequisites
 
