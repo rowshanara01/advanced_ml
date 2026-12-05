@@ -46,7 +46,7 @@ Describe what the project does, the problem it solves, and who it is for. Two or
 | Dependencies     | Listed in `requirements.txt`  |
 | Testing          | pytest                        |
 
-## Project Structure
+#### Project Structure
 
 ```
 your-repo-name/
