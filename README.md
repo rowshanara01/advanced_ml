@@ -184,7 +184,7 @@ The included `Dockerfile` makes deployment straightforward on any platform that 
 | Docker build fails               | Check your Docker is running and the base image version    |
 | Permission denied (Docker, Linux)| Add your user to the `docker` group or use `sudo`          |
 
-## Roadmap
+#### Roadmap
 
 - [ ] Add more tests and improve coverage
 - [ ] Add CI with GitHub Actions
